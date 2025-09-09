@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Boutique en Ligne</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- En-tête -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Tech<span>Shop</span></div>
+                
+                <button class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="#" class="active">Accueil</a></li>
+                        <li><a href="#">Produits</a></li>
+                        <li><a href="#">Catégories</a></li>
+                        <li><a href="#">Nouveautés</a></li>
+                        <li><a href="#">Promotions</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-icons">
+                    <button class="icon-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="fas fa-user"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="count">3</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Bannière principale -->
+    <section class="hero">
+        <div class="container">
+            <h1>Des produits high-tech à prix imbattables</h1>
+            <p>Découvrez notre sélection de produits tech soigneusement choisis pour leur qualité et leur rapport qualité-prix exceptionnel.</p>
+            <a href="#products" class="btn">Découvrir nos produits</a>
+        </div>
+    </section>
+
+    <!-- Section produits -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <h2 class="section-title">Nos Produits Populaires</h2>
+            
+            <div class="products-grid">
+                <!-- Produit 1 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Casque audio" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Casque Audio Premium</h3>
+                        <p class="product-desc">Casque sans fil avec annulation de bruit active et autonomie de 30 heures.</p>
+                        <div class="product-price">129,99 €</div>
+                        <button class="buy-btn">Acheter maintenant</button>
+                    </div>
+                </div>
+                
+                <!-- Produit 2 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Montre connectée" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Montre Connectée Fitness</h3>
+                        <p class="product-desc">Suivez votre activité physique, vos pulsations et recevez des notifications.</p>
+                        <div class="product-price">89,99 €</div>
+                        <button class="buy-btn">Acheter maintenant</button>
+                    </div>
+                </div>
+                
+                <!-- Produit 3 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1530893609608-32a9af3aa95c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Haut-parleur portable" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Enceinte Bluetooth</h3>
+                        <p class="product-desc">Soundbox portable avec stéréo puissante et autonomie de 24 heures.</p>
+                        <div class="product-price">79,99 €</div>
+                        <button class="buy-btn">Acheter maintenant</button>
+                    </div>
+                </div>
+                
+                <!-- Produit 4 -->
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Écouteurs sans fil" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Écouteurs True Wireless</h3>
+                        <p class="product-desc">Écouteurs sans fil avec étui de charge et qualité sonore exceptionnelle.</p>
+                        <div class="product-price">69,99 €</div>
+                        <button class="buy-btn">Acheter maintenant</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>À propos de TechShop</h3>
+                    <p>TechShop est votre destination pour les produits high-tech de qualité à des prix abordables depuis 2010.</p>
+                    <p>Nous nous engageons à vous offrir les meilleurs produits avec un service client exceptionnel.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Accueil</a></li>
+                        <li><a href="#">Produits</a></li>
+                        <li><a href="#">À propos</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contactez-nous</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Rue du Commerce, Paris</p>
+                    <p><i class="fas fa-phone"></i> +33 1 23 45 67 89</p>
+                    <p><i class="fas fa-envelope"></i> contact@techshop.fr</p>
+                    
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 TechShop. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Script pour le menu mobile
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.getElementById('main-nav').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
